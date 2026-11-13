@@ -1,6 +1,10 @@
 {
   description = "<PROJECT> (Development)";
 
+  inputs.crane = {
+    url = "github:ipetkov/crane/master";
+  };
+
   inputs.flake-parts = {
     url = "github:hercules-ci/flake-parts/main";
     inputs.nixpkgs-lib = {
