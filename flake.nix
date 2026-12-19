@@ -18,6 +18,12 @@
         description = "General and unspecified use cases";
         welcomeText = builtins.readFile ./templates/plain/README.md;
       };
+
+      rust = {
+        path = ./templates/rust;
+        description = "Multi-crates Rust monorepo";
+        welcomeText = builtins.readFile ./templates/rust/README.md;
+      };
     };
   };
 }
