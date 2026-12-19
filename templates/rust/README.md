@@ -1,8 +1,8 @@
-# Plain Template
+# Rust Template
 
 ## Overview
 
-A template for general and unspecified use cases.
+A template for Multi-crates Rust monorepo.
 
 This flake contains a flake partition `nix/flake/dev`, where all development-only flake inputs and outputs, such as `devShells`, should be placed. See also <https://flake.parts/options/flake-parts-partitions.html>.
 
@@ -13,7 +13,7 @@ This flake contains a flake partition `nix/flake/dev`, where all development-onl
 Inside an empty directory, run the following command:
 
 ```sh
-nix flake init -t github:StarryReverie/StarryNix-Bootstrap#plain
+nix flake init -t github:StarryReverie/StarryNix-Bootstrap#rust
 ```
 
 The lockfile in the template repository may be outdated, you can run the following command to update flake inputs:
@@ -36,4 +36,7 @@ git add .
 
 You may need to replace the following placeholder:
 
-- `<PROJECT>`: The name of the project.
+- `<PROJECT>`
+- `<DESCRIPTION>`
+- `<REPOSITORY>`
+- `<LICENSE>`
